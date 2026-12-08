@@ -1,0 +1,223 @@
+{
+  "step1": {
+    "title": "Personal Identity",
+    "subtitle": "Please provide your basic identity details to get started with your application.",
+    "step_indicator": "Step 1 of 4",
+    "fields": {
+      "full_name": {
+        "label": "Name as per Aadhaar / Govt ID",
+        "placeholder": "Full name as on Aadhaar",
+        "help": "Ensure the spelling matches your government-issued ID card."
+      },
+      "mobile_number": {
+        "label": "Mobile Number",
+        "placeholder": "98765 43210",
+        "help": "Primary 10-digit contact number. Must be unique."
+      },
+      "date_of_birth": {
+        "label": "Date of Birth",
+        "placeholder": "DD-MM-YYYY",
+        "help": "You must be 18 years or older to apply."
+      },
+      "gender": {
+        "label": "Gender",
+        "help": "Select your gender identity as per records.",
+        "options": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        }
+      },
+      "profile_photo": {
+        "label": "Profile Photo / Live Selfie",
+        "help": "Provide a clear face photo. Your face must be clearly visible with adequate lighting.",
+        "take_photo": "Take Selfie",
+        "upload_file": "Upload Photo",
+        "retake": "Retake / Change",
+        "remove": "Remove",
+        "instruction_clear_face": "Face the camera directly with a neutral expression",
+        "instruction_lighting": "Ensure good lighting and avoid shadows on your face",
+        "instruction_no_accessories": "Avoid sunglasses, masks, or hats that cover your face",
+        "uploading": "Uploading photo...",
+        "camera_permission_denied": "Camera permission was denied. Please allow camera access or upload an image file.",
+        "camera_start_error": "Could not access device camera. Please upload an image file instead.",
+        "capture_button": "Capture Photo",
+        "cancel_camera": "Cancel Camera"
+      }
+    },
+    "buttons": {
+      "continue": "Continue to Step 2",
+      "saving": "Saving draft...",
+      "saved": "Draft saved"
+    },
+    "errors": {
+      "name_required": "Full name is required",
+      "name_min_length": "Full name must be at least 2 characters",
+      "mobile_required": "Mobile number is required",
+      "mobile_invalid": "Enter a valid 10-digit mobile number",
+      "mobile_duplicate": "This mobile number is already registered with another application",
+      "dob_required": "Date of birth is required",
+      "dob_future": "Date of birth cannot be in the future",
+      "dob_underage": "You must be at least 18 years old to apply",
+      "gender_required": "Please select your gender",
+      "photo_required": "A clear profile photo is required to continue",
+      "photo_format": "Only JPG, PNG, and WebP images are allowed",
+      "photo_size": "Photo size must not exceed 5MB",
+      "network_error": "Failed to save details. Please check your connection."
+    }
+  },
+  "step2": {
+    "title": "Address & Location",
+    "subtitle": "Provide your current physical location and hometown residence details.",
+    "step_indicator": "Step 2 of 4",
+    "fields": {
+      "present_address": {
+        "label": "Present Address (Current Living Location)",
+        "placeholder": "House/Flat no., Building name, Street, Area, Landmark",
+        "help": "Provide full physical address of your current stay."
+      },
+      "current_pincode": {
+        "label": "Current PIN Code (6 Digits)",
+        "placeholder": "e.g. 411001",
+        "help": "Exact 6-digit postal code of your current stay area."
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "e.g. Pune",
+        "help": "City associated with your current PIN code."
+      },
+      "state": {
+        "label": "State",
+        "placeholder": "e.g. Maharashtra",
+        "help": "State associated with your current PIN code."
+      },
+      "permanent_same_as_present": {
+        "label": "Permanent address is same as present",
+        "help": "Saves time: uncheck only if native village/town differs"
+      },
+      "permanent_address": {
+        "label": "Permanent Address (Native / Hometown Location)",
+        "placeholder": "House no., Village/Town, Post Office, Tehsil, District",
+        "help": "Permanent address as per government ID records."
+      }
+    },
+    "buttons": {
+      "continue": "Continue to Step 3",
+      "back": "Back to Step 1",
+      "saving": "Saving draft...",
+      "saved": "Draft saved"
+    },
+    "errors": {
+      "present_address_required": "Present address is required",
+      "pincode_required": "6-digit PIN code is required",
+      "pincode_invalid": "PIN code must be exactly 6 numeric digits",
+      "city_required": "City is required",
+      "state_required": "State is required",
+      "permanent_address_required": "Permanent address is required when different from present",
+      "network_error": "Failed to save address details. Please check your connection."
+    }
+  },
+  "step3": {
+    "title": "Document Readiness",
+    "subtitle": "Please declare if you possess these essential financial documents.",
+    "pan": {
+      "question": "Do you have a PAN Card?",
+      "help": "Permanent Account Number issued by the Income Tax Department."
+    },
+    "bank": {
+      "question": "Active Bank Account?",
+      "help": "A valid bank account in your name for salary disbursement."
+    },
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "buttons": {
+      "continue": "Continue to Step 4",
+      "back": "Back to Step 2",
+      "saving": "Saving draft...",
+      "saved": "Draft saved"
+    },
+    "errors": {
+      "pan_required": "Please indicate whether you have a PAN Card",
+      "bank_required": "Please indicate whether you have an active bank account",
+      "network_error": "Failed to save document readiness. Please check your connection."
+    }
+  },
+  "step4": {
+    "title": "Job Preferences",
+    "subtitle": "Select all the positions you are comfortable working in.",
+    "roles": {
+      "SECURITY_GUARD": "Security Guard",
+      "CLEANING_HOUSEKEEPING": "Cleaning & Housekeeping",
+      "DRIVER": "Driver (Commercial / Personal)",
+      "WAREHOUSE_GENERAL_HELPER": "Warehouse / General Helper",
+      "SANITARY_WORKER": "Sanitary Worker",
+      "OTHER": "Other (Specify on phone call)"
+    },
+    "buttons": {
+      "continue": "Continue to Review",
+      "back": "Back to Step 3",
+      "saving": "Saving draft...",
+      "saved": "Draft saved",
+      "select_all": "Select All",
+      "clear_all": "Clear All"
+    },
+    "errors": {
+      "role_required": "Please select at least one job preference to continue",
+      "network_error": "Failed to save job preferences. Please check your connection."
+    }
+  },
+  "review": {
+    "title": "Application Review",
+    "subtitle": "Please review all your details carefully before final submission.",
+    "step_indicator": "Review Stage",
+    "sections": {
+      "personal": "Personal Identity",
+      "address": "Address & Location",
+      "documents": "Document Readiness",
+      "job_preferences": "Job Preferences"
+    },
+    "fields": {
+      "full_name": "Full Name",
+      "mobile_number": "Mobile Number",
+      "date_of_birth": "Date of Birth",
+      "gender": "Gender",
+      "profile_photo": "Profile Photo",
+      "present_address": "Present Address",
+      "current_pincode": "PIN Code",
+      "city": "City",
+      "state": "State",
+      "permanent_address": "Permanent Address",
+      "pan_card": "PAN Card",
+      "bank_account": "Active Bank Account",
+      "selected_roles": "Selected Job Roles"
+    },
+    "buttons": {
+      "edit": "Edit",
+      "back": "Back to Job Preferences",
+      "save_and_return": "Save & Return to Review",
+      "back_to_review": "Back to Review",
+      "submit": "Submit Application",
+      "submitting": "Submitting Application..."
+    },
+    "success": {
+      "title": "Application Submitted Successfully",
+      "badge": "Submitted",
+      "reference_number_label": "Application Reference Number",
+      "submitted_at_label": "Submitted On",
+      "message": "Your application has been successfully submitted and received. Please save your reference number for future communication.",
+      "reopen_notice": "You can view your submitted application at any time using this same link.",
+      "locked_notice": "Submitted applications are final and cannot be edited."
+    },
+    "readonly_banner": {
+      "title": "Application Submitted",
+      "message": "This application was submitted and is now in read-only mode. Details cannot be edited."
+    },
+    "errors": {
+      "validation_failed": "Please complete all required fields across all sections before submitting.",
+      "submit_failed": "Failed to submit application. Please check your connection and try again.",
+      "already_submitted": "Application has already been submitted and cannot be edited."
+    }
+  }
+}

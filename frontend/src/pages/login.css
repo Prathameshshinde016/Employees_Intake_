@@ -1,0 +1,36 @@
+/* ==========================================================================
+   Vigilo R Login Screen Styles (Custom CSS & Dark Mode Autofill Overrides)
+   Include this file in your main CSS or import in LoginPage
+   ========================================================================== */
+
+/* Dark input styles & WebKit autofill override */
+.login-dark-input {
+  color-scheme: dark !important;
+  background-color: #0c1a2f !important;
+  color: #ffffff !important;
+}
+
+.login-dark-input:-webkit-autofill,
+.login-dark-input:-webkit-autofill:hover,
+.login-dark-input:-webkit-autofill:focus,
+.login-dark-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #0c1a2f inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  transition: background-color 500000s ease-in-out 0s !important;
+}
+
+/* Dark Checkbox styling */
+.login-dark-checkbox {
+  color-scheme: dark !important;
+  background-color: #0c1a2f !important;
+  border-color: #475569 !important;
+}
+
+/* Prevent viewport scrollbars on login page */
+html:has(.login-screen-locked),
+body:has(.login-screen-locked) {
+  overflow: hidden !important;
+  height: 100% !important;
+  max-height: 100vh !important;
+}
